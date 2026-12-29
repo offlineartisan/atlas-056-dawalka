@@ -1,10 +1,16 @@
 # atlas-056-dawalka
 
-Stable Audio 3 text-to-audio DAW plugin (macOS MLX)
+**Glass currents** · Blend drifting noise and resonant clusters.
+
+![Atlas 056 Glass currents CLAP editor with Shards, Drift, Air and Shimmer controls](docs/screenshot.png)
+
+[More in Wavetables and textures](https://github.com/offlineartisan/gedk-atlas#wavetables-and-textures) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [pcixmix/DAWalka](https://github.com/pcixmix/DAWalka) (MIT) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Stable Audio 3 text-to-audio DAW plugin (macOS MLX)
 
 ## Download (Linux & macOS CLAP)
 
