@@ -1,6 +1,6 @@
 [package]
 name = "atlas-056-dawalka"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "Stable Audio 3 text-to-audio DAW plugin (macOS MLX)"
